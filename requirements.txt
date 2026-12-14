@@ -1,0 +1,6 @@
+
+streamlit
+pandas
+GitPython
+pytest
+pytest-cov
